@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "inter", sans-serif;
+}
+
+main {
+  background-color: #0a0c1c;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div.card {
+  width: 1110px;
+  height: 446px;
+  background-color: #1b1937;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+span.word {
+  color: #ab5cdb;
+}
+
+p.discover {
+  font-size: 15px;
+  font-weight: 400;
+  color: #c6c5cd;
+  margin-top: 25px;
+}
+
+div.numbers {
+  display: flex;
+  gap: 63px;
+  justify-content: center;
+  margin-top: 72px;
+}
+
+div.texttwo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 79px;
+  height: 56px;
+}
+
+h2.h2 {
+  color: #ffffff;
+}
+
+p.little {
+  color: #a4a3af;
+}
+
+.text {
+  padding: 71px 124.5px 59px 70px;
+}
